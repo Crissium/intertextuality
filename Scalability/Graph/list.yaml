@@ -1,0 +1,1094 @@
+# The Cambridge Companion to English Novelists
+- name: Daniel Defoe
+  born: 1660
+  died: 1731
+  books:
+    - title: Robinson Crusoe
+      published: 1719
+    - title: Moll Flanders
+      published: 1722
+    - title: A Journal of the Plague Year
+      published: 1722
+- name: Samuel Richardson
+  born: 1689
+  died: 1761
+  books:
+    - title: Pamela
+      published: 1741
+    - title: Clarissa Harlowe
+      published: 1748
+- name: Henry Fielding
+  born: 1707
+  died: 1754
+  books:
+    - title: Joseph Andrews
+      published: 1742
+    - title: Tom Jones
+      published: 1749
+- name: Frances Burney
+  born: 1752
+  died: 1840
+  books:
+    - title: Evelina
+      published: 1778
+    - title: Cecilia
+      published: 1782
+- name: Jane Austen
+  born: 1775
+  died: 1817
+  books:
+    - title: Sense and Sensibility
+      published: 1811
+    - title: Pride and Prejudice
+      published: 1813
+    - title: Mansfield Park
+      published: 1814
+    - title: Emma
+      published: 1815
+    - title: Persuasion
+      published: 1818
+    - title: Northanger Abbey
+      published: 1818
+- name: Walter Scott
+  born: 1771
+  died: 1832
+  books:
+    - title: Waverley
+      published: 1814
+    - title: Ivanhoe
+      published: 1819
+    - title: Kenilworth
+      published: 1821
+- name: Charles Dickens
+  born: 1812
+  died: 1870
+  books:
+    - title: Oliver Twist
+      published: 1838
+    - title: Nicholas Nickleby
+      published: 1839
+    - title: A Christmas Carol
+      published: 1843
+    - title: David Copperfield
+      published: 1850
+    - title: Bleak House
+      published: 1853
+    - title: A Tale of Two Cities
+      published: 1859
+    - title: Great Expectations
+      published: 1861
+- name: William Makepeace Thackeray
+  born: 1811
+  died: 1863
+  books:
+    - title: Vanity Fair
+      published: 1848
+- name: Charlotte Brontë
+  born: 1816
+  died: 1855
+  books:
+    - title: The Professor
+      published: 1846 # Actually written in 1846, but published posthumously in 1857
+    - title: Jane Eyre
+      published: 1847
+    - title: Shirley
+      published: 1849
+    - title: Villette
+      published: 1853
+- name: Emily Brontë
+  born: 1818
+  died: 1848
+  books:
+    - title: Wuthering Heights
+      published: 1847
+- name: Elizabeth Gaskell
+  born: 1810
+  died: 1865
+  books:
+    - title: Mary Barton
+      published: 1848
+    - title: Cranford
+      published: 1853
+    - title: North and South
+      published: 1855
+    - title: A Life of Charlotte Brontë
+      published: 1857
+- name: George Eliot
+  born: 1819
+  died: 1880
+  books:
+    - title: Adam Bede
+      published: 1859
+    - title: The Mill on the Floss
+      published: 1860
+    - title: Middlemarch
+      published: 1872
+- name: Thomas Hardy
+  born: 1840
+  died: 1928
+  books:
+    - title: The Mayor of Casterbridge
+      published: 1886
+    - title: Tess of the d'Urbervilles
+      published: 1891
+    - title: Jude the Obscure
+      published: 1896
+- name: Henry James
+  born: 1843
+  died: 1916
+  books:
+    - title: The Portrait of a Lady
+      published: 1881
+    - title: The Bostonians
+      published: 1886
+    - title: The Ambassadors
+      published: 1903
+- name: Joseph Conrad
+  born: 1857
+  died: 1924
+  books:
+    - title: Heart of Darkness
+      published: 1902
+    - title: Nostromo
+      published: 1904
+- name: D. H. Lawrence
+  born: 1885
+  died: 1930
+  books:
+    - title: Sons and Lovers
+      published: 1913
+    - title: The Rainbow
+      published: 1915
+    - title: Women in Love
+      published: 1921
+- name: James Joyce
+  born: 1882
+  died: 1941
+  books:
+    - title: Ulysses
+      published: 1922
+- name: E. M. Forster
+  born: 1879
+  died: 1970
+  books:
+    - title: A Room with a View
+      published: 1908
+    - title: Howards End
+      published: 1910
+    - title: A Passage to India
+      published: 1924
+- name: Virginia Woolf
+  born: 1882
+  died: 1941
+  books:
+    - title: Jacob's Room
+      published: 1922
+    - title: Mrs Dalloway
+      published: 1925
+    - title: To the Lighthouse
+      published: 1927
+- name: Evelyn Waugh
+  born: 1903
+  died: 1966
+  books:
+    - title: Decline and Fall
+      published: 1928
+    - title: Brideshead Revisited
+      published: 1945
+
+# The Cambridge Companion to English Poets
+- name: William Shakespeare
+  born: 1564
+  died: 1616
+  books:
+    # Comedies
+    - title: A Midsummer Night's Dream
+      published: 1595
+    - title: As You Like It
+      published: 1599
+    # Historical plays
+    - title: Richard III
+      published: 1592
+    - title: Henry V
+      published: 1599
+    # Greek and Roman plays
+    - title: Julius Caesar
+      published: 1599
+    - title: Antony and Cleopatra
+      published: 1607
+    # Enigmatic comedies
+    - title: All's Well That Ends Well
+      published: 1602
+    - title: Measure for Measure
+      published: 1604
+    # Tragedies
+    - title: Romeo and Juliet
+      published: 1597
+    - title: Hamlet
+      published: 1601
+    - title: Othello
+      published: 1603
+    - title: King Lear
+      published: 1606
+    - title: Macbeth
+      published: 1606
+    # Tragicomedies
+    - title: The Winter's Tale
+      published: 1611
+    - title: The Tempest
+      published: 1611
+    # Poetry
+    - title: Sonnets
+      published: 1609
+- name: John Donne
+  born: 1572
+  died: 1631
+  books:
+    - title: Poems
+      published: 1633 # donne-1052.txt
+- name: George Herbert
+  born: 1593
+  died: 1633
+  books:
+    - title: The Temple
+      published: 1633
+- name: John Milton
+  born: 1608
+  died: 1674
+  books:
+    - title: Paradise Lost
+      published: 1674 # Revised
+    - title: Paradise Regained
+      published: 1671
+- name: Andrew Marvell
+  born: 1621
+  died: 1678
+  books:
+    - title: Miscellaneous Poems # 3052.txt
+      published: 1678
+- name: John Dryden
+  born: 1631
+  died: 1700
+  books:
+    - title: All for Love
+      published: 1678
+    - title: Absalom and Achitophel
+      published: 1681
+- name: Jonathan Swift
+  born: 1667
+  died: 1745
+  books:
+    - title: Gulliver's Travels
+      published: 1726
+- name: Alexander Pope
+  born: 1688
+  died: 1744
+  books:
+    - title: The Rape of the Lock
+      published: 1714 # Enlarged
+    - title: An Essay on Man
+      published: 1734
+    - title: The Iliad
+      published: 1720
+    - title: The Odyssey
+      published: 1726
+- name: William Blake
+  born: 1757
+  died: 1827
+  books:
+    - title: Songs of Innocence and Experience
+      published: 1794
+- name: William Wordsworth
+  born: 1770
+  died: 1850
+  books:
+    - title: Lyrical Ballads # With Samuel Taylor Coleridge
+      published: 1798
+    - title: Poems in Two Volumes
+      published: 1807
+    - title: The Prelude
+      published: 1850
+- name: Samuel Taylor Coleridge
+  born: 1772
+  died: 1834
+  books:
+    - title: Christabel
+      published: 1816
+    - title: Kubla Khan
+      published: 1816
+- name: George Gordon Byron
+  born: 1788
+  died: 1824
+  books:
+    - title: Childe Harold's Pilgrimage
+      published: 1818
+    - title: Don Juan
+      published: 1824
+    # TODO: the short poems
+    # Perhaps I'll leave out 'She Walks in Beauty'
+- name: Percy Bysshe Shelley
+  born: 1792
+  died: 1822
+  books:
+    - title: The Complete Poetical Works of Percy Bysshe Shelley
+      published: 1824
+- name: John Keats
+  born: 1795
+  died: 1821
+  books:
+    - title: The Poems of John Keats # 3259.txt (this edition includes poems published after 1817)
+      published: 1820
+- name: Alfred Lord Tennyson
+  born: 1809
+  died: 1892
+  books:
+    - title: In Memoriam
+      published: 1850
+    - title: The Charge of the Light Brigade
+      published: 1854
+    - title: Idylls of the King
+      published: 1859
+- name: Robert Browning
+  born: 1812
+  died: 1889
+  books:
+    - title: Dramatic Lyrics
+      published: 1842
+    - title: The Ring and the Book
+      published: 1869
+- name: Christina Rossetti
+  born: 1830
+  died: 1894
+  books:
+    - title: Goblin Market and Other Poems
+      published: 1862 # There's a later edition
+    - title: The Prince's Progress and Other Poems
+      published: 1866
+    - title: Time Flies
+      published: 1885
+- name: William Butler Yeats
+  born: 1865
+  died: 1939
+  books:
+    - title: The Countess Kathleen
+      published: 1892
+    - title: The Celtic Twilight
+      published: 1893
+    - title: The Tower
+      published: 1928
+    - title: The Winding Stair
+      published: 1929
+- name: T. S. Eliot
+  born: 1888
+  died: 1965
+  books:
+    - title: The Waste Land
+      published: 1922
+    - title: Four Quartets
+      published: 1943
+
+# Modern Political Thought
+- name: Niccolò Machiavelli
+  born: 1469
+  died: 1527
+  books:
+    - title: The Prince
+      published: 1532
+- name: Thomas Hobbes
+  born: 1588
+  died: 1679
+  books:
+    - title: Leviathan
+      published: 1651
+- name: John Locke
+  born: 1632
+  died: 1704
+  books:
+    - title: Two Treatises of Government
+      published: 1690
+    - title: An Essay concerning Human Understanding
+      published: 1690
+- name: David Hume
+  born: 1711
+  died: 1776
+  books:
+    - title: A Treatise of Human Nature
+      published: 1740
+    - title: History of England
+      published: 1762
+- name: Jean-Jacques Rousseau
+  born: 1712
+  died: 1778
+  books:
+    - title: Julie, or the New Heloise
+      published: 1761
+    - title: Émile
+      published: 1762
+    - title: The Social Contract
+      published: 1762
+    - title: Confessions
+      published: 1782
+- name: Adam Smith
+  born: 1723
+  died: 1790
+  books:
+    - title: The Wealth of Nations
+      published: 1776
+- name: Immanuel Kant
+  born: 1724
+  died: 1804
+  books:
+    - title: Critique of Pure Reason
+      published: 1781
+    - title: Critique of Practical Reason
+      published: 1788
+- name: Charles Montesquieu
+  born: 1689
+  died: 1755
+  books:
+    - title: The Spirit of the Laws
+      published: 1748
+- name: Alexander Hamilton
+  born: 1757
+  died: 1804
+  books:
+    - title: The Federalist Papers # With James Madison and John Jay
+      published: 1788
+- name: James Madison
+  born: 1751
+  died: 1836
+  books:
+    - title: The United States Constitution
+      published: 1787
+    - title: The Bill of Rights
+      published: 1789
+- name: Jeremy Bentham
+  born: 1748
+  died: 1832
+  books:
+    - title: An Introduction to the Principles of Morals and Legislation
+      published: 1789
+- name: John Stuart Mill
+  born: 1806
+  died: 1873
+  books:
+    - title: On Liberty
+      published: 1859
+    - title: Utilitarianism
+      published: 1861
+- name: Georg Wilhelm Friedrich Hegel
+  born: 1770
+  died: 1831
+  books:
+    - title: Phenomenology of Spirit
+      published: 1807
+    - title: Science of Logic
+      published: 1816
+- name: Karl Marx
+  born: 1818
+  died: 1883
+  books:
+    - title: The Communist Manifesto # With Friedrich Engels
+      published: 1848
+    - title: Das Kapital
+      published: 1867
+- name: Friedrich Wilhelm Nietzsche
+  born: 1844
+  died: 1900
+  books:
+    - title: The Birth of Tragedy
+      published: 1872
+    - title: Thus Spoke Zarathustra
+      published: 1883
+    - title: Beyond Good and Evil
+      published: 1886
+
+# Historical Theology: An Introduction to the History of Christian Thought
+- name: Martin Luther
+  born: 1483
+  died: 1546
+  books:
+    - title: The Ninety-Five Theses
+      published: 1517
+    - title: On the Freedom of a Christian
+      published: 1520
+    - title: Treatise on Good Works
+      published: 1520
+- name: Huldrych Zwingli
+  born: 1484
+  died: 1531
+  books:
+    - title: The Sixty-Seven Articles
+      published: 1523
+    - title: Commentary on True and False Religion
+      published: 1525
+- name: John Calvin
+  born: 1509
+  died: 1564
+  books:
+    - title: Institutes of the Christian Religion
+      published: 1536
+- name: Teresa of Avilà
+  born: 1515
+  died: 1582
+  books:
+    - title: The Way of Perfection
+      published: 1583
+    - title: The Interior Castle
+      published: 1588
+- name: Jonathan Edwards
+  born: 1703
+  died: 1758
+  books:
+    - title: The Freedom of the Will
+      published: 1754
+    - title: Religious Affections
+      published: 1746
+- name: Friedrich Daniel Ernst Schleiermacher
+  born: 1768
+  died: 1834
+  books:
+    - title: The Christian Faith
+      published: 1831 # Second edition
+- name: Karl Barth
+  born: 1886
+  died: 1968
+  books:
+    - title: Epistle to the Romans
+      published: 1919
+
+# The English Philosophers From Bacon to Mill
+- name: Francis Bacon
+  born: 1561
+  died: 1626
+  books:
+    - title: The Advancement of Learning
+      published: 1605
+    - title: Novum Organum
+      published: 1620
+    - title: Essays
+      published: 1597 # Original
+
+
+# The European Philosophers From Descartes to Nietzsche
+- name: Baruch de Spinoza
+  born: 1632
+  died: 1677
+  books:
+    - title: Ethics
+      published: 1677
+- name: René Descartes
+  born: 1596
+  died: 1650
+  books:
+    - title: Discourse on the Method
+      published: 1637
+    - title: Meditations on First Philosophy
+      published: 1641
+    - title: Principles of Philosophy
+      published: 1644
+- name: Blaise Pascal
+  born: 1623
+  died: 1662
+  books:
+    - title: Provincial Letters
+      published: 1657
+    - title: Pensées
+      published: 1670
+- name: Gottfried Wilhelm Leibniz
+  born: 1646
+  died: 1716
+  books:
+    - title: Discourse on Metaphysics
+      published: 1686
+    - title: Theodicy
+      published: 1710
+    - title: Monadology
+      published: 1714
+- name: Arthur Schopenhauer
+  born: 1788
+  died: 1860
+  books:
+    - title: The World as Will and Representation
+      published: 1819
+    - title: Parerga and Paralipomena
+      published: 1862
+- name: Auguste Comte
+  born: 1798
+  died: 1857
+  books:
+    - title: Course of Positive Philosophy
+      published: 1842
+    - title: System of Positive Polity
+      published: 1854
+
+# Two scientists that came to my mind
+- name: Isaac Newton
+  born: 1642
+  died: 1727
+  books:
+    - title: Principia Mathematica
+      published: 1687
+- name: Charles Darwin
+  born: 1809
+  died: 1882
+  books:
+    - title: On the Origin of Species
+      published: 1859
+    - title: The Descent of Man
+      published: 1871
+
+# The Literature of the United States
+- name: Washington Irving
+  born: 1783
+  died: 1859
+  books:
+    - title: The Sketch Book of Geoffrey Crayon, Gent
+      published: 1820
+- name: James Fenimore Cooper
+  born: 1789
+  died: 1851
+  books:
+    - title: The Last of the Mohicans
+      published: 1826
+- name: Edgar Allan Poe
+  born: 1809
+  died: 1849
+  books:
+    - title: The Fall of the House of Usher
+      published: 1840
+    - title: The Murders in the Rue Morgue
+      published: 1841
+    - title: The Raven
+      published: 1845
+- name: Nathaniel Hawthorne
+  born: 1804
+  died: 1864
+  books:
+    - title: Twice-Told Tales
+      published: 1837
+    - title: The Scarlet Letter
+      published: 1850
+    - title: The House of the Seven Gables
+      published: 1851
+- name: Ralph Waldo Emerson
+  born: 1803
+  died: 1882
+  books:
+    - title: Nature
+      published: 1836
+    - title: 'Essays: First Series'
+      published: 1841
+    - title: 'Essays: Second Series'
+      published: 1844
+    - title: The Conduct of Life
+      published: 1860
+- name: Henry David Thoreau
+  born: 1817
+  died: 1862
+  books:
+    - title: Walden
+      published: 1854
+    - title: Civil Disobedience
+      published: 1849
+- name: Walt Whitman
+  born: 1819
+  died: 1892
+  books:
+    - title: Leaves of Grass
+      published: 1892 # Deathbed edition
+- name: Herman Melville
+  born: 1819
+  died: 1891
+  books:
+    - title: Moby Dick
+      published: 1851
+- name: Henry Wadsworth Longfellow
+  born: 1807
+  died: 1882
+  books:
+    - title: Evangeline
+      published: 1847
+    - title: The Song of Hiawatha
+      published: 1855
+    - title: Tales of a Wayside Inn # Paul Revere's Ride
+      published: 1863 
+- name: Oliver Wendell Holmes
+  born: 1809
+  died: 1894
+  books:
+    - title: The Autocrat of the Breakfast Table
+      published: 1858
+    - title: The Professor of the Breakfast Table
+      published: 1860
+    - title: The Poet of the Breakfast Table
+      published: 1872
+- name: Mark Twain
+  born: 1835
+  died: 1910
+  books:
+    - title: The Adventures of Tom Sawyer
+      published: 1876
+    - title: The Adventures of Huckleberry Finn
+      published: 1885
+- name: Stephen Crane
+  born: 1871
+  died: 1900
+  books:
+    - title: The Red Badge of Courage
+      published: 1895
+- name: Jack London
+  born: 1876
+  died: 1916
+  books:
+    - title: The Call of the Wild
+      published: 1903
+    - title: White Fang
+      published: 1906
+    - title: John Barleycorn
+      published: 1913
+- name: Theodore Dreiser
+  born: 1871
+  died: 1945
+  books:
+    - title: Sister Carrie
+      published: 1900
+    - title: An American Tragedy
+      published: 1925
+- name: Edith Wharton
+  born: 1862
+  died: 1937
+  books:
+    - title: The Age of Innocence
+      published: 1920
+- name: Margaret Fuller
+  born: 1810
+  died: 1850
+  books:
+    - title: Woman in the Nineteenth Century
+      published: 1845
+- name: Harriet Beecher Stowe
+  born: 1811
+  died: 1896
+  books:
+    - title: Uncle Tom's Cabin
+      published: 1852
+- name: Kate Chopin
+  born: 1851
+  died: 1904
+  books:
+    - title: The Awakening
+      published: 1899
+- name: Willa Cather
+  born: 1876
+  died: 1974
+  books:
+    - title: O Pioneers!
+      published: 1913
+    - title: Death Comes for the Archbishop
+      published: 1927
+- name: Louisa May Alcott
+  born: 1832
+  died: 1888
+  books:
+    - title: Little Women
+      published: 1869
+- name: Ernest Hemingway
+  born: 1899
+  died: 1961
+  books:
+    - title: The Sun Also Rises
+      published: 1926
+    - title: A Farewell to Arms
+      published: 1929
+    - title: For Whom the Bell Tolls
+      published: 1940
+    - title: The Old Man and the Sea
+      published: 1952
+- name: O Henry
+  born: 1862
+  died: 1910
+  books:
+    - title: Cabbages and Kings
+      published: 1904
+    - title: The Voice of the City
+      published: 1908
+
+# The Oxford Guide to Literature in English Translation
+
+## Arabic
+- name: Henry Weber # Arabian Nights' Entertainments (more exactly, Tales of the East)
+  born: 1783
+  died: 1818
+  books:
+    - title: Arabian Nights' Entertainments
+      published: 1812
+
+## KJV Bible
+- name: Richard Bancroft
+  born: 1544
+  died: 1610
+  books:
+    - title: The Holy Bible
+      published: 1611
+
+## Welsh
+- name: Charlotte Guest # Mabinogion
+  born: 1812
+  died: 1895
+  books:
+    - title: Mabinogion
+      published: 1838
+
+## French
+- name: Michel de Montaigne
+  born: 1533
+  died: 1592
+  books:
+    - title: Essays
+      published: 1588
+- name: Molière
+  born: 1622
+  died: 1673
+  books:
+    - title: Tartuffe
+      published: 1664
+    - title: The Misanthrope
+      published: 1666
+    - title: The Miser
+      published: 1668
+- name: Jean de la Fontaine
+  born: 1621
+  died: 1695
+  books:
+    - title: Fables
+      published: 1694
+- name: Voltaire
+  born: 1694
+  died: 1778
+  books:
+    - title: Letters on the English # Lettres philosophiques
+      published: 1734
+    - title: Candide
+      published: 1759
+- name: Stendhal
+  born: 1783
+  died: 1842
+  books:
+    - title: The Red and the Black
+      published: 1830
+    - title: The Charterhouse of Parma
+      published: 1839
+- name: Honoré de Balzac
+  born: 1799
+  died: 1850
+  books:
+    - title: Eugénie Grandet
+      published: 1833
+    - title: Le Père Goriot
+      published: 1835
+- name: Alexandre Dumas # père
+  born: 1802
+  died: 1870
+  books:
+    - title: The Three Musketeers
+      published: 1844
+    - title: The Count of Monte Cristo
+      published: 1844
+- name: Victor Hugo
+  born: 1802
+  died: 1885
+  books:
+    - title: The Hunchback of Notre-Dame
+      published: 1831
+    - title: Les Misérables
+      published: 1862
+- name: Gustave Flaubert
+  born: 1821
+  died: 1880
+  books:
+    - title: Madame Bovary
+      published: 1857
+    - title: Sentimental Education
+      published: 1869
+- name: Émile Zola
+  born: 1840
+  died: 1902
+  books:
+    - title: Nana
+      published: 1880
+    - title: Germinal
+      published: 1885
+- name: Charles Baudelaire
+  born: 1821
+  died: 1867
+  books:
+    - title: Les Fleurs du mal
+      published: 1857
+- name: Marcel Proust
+  born: 1871
+  died: 1922
+  books:
+    - title: In Search of Lost Time
+      published: 1927
+
+## German
+- name: Johann Wolfgang von Goethe
+  born: 1749
+  died: 1832
+  books:
+    - title: The Sorrows of Young Werther
+      published: 1774
+    - title: Faust
+      published: 1832
+- name: Friedrich von Schiller
+  born: 1759
+  died: 1805
+  books:
+    - title: Wallenstein
+      published: 1800
+    - title: Mary Stuart
+      published: 1800
+    - title: William Tell
+      published: 1804
+    # Where is the Ode to Joy?
+- name: Heinrich Heine
+  born: 1797
+  died: 1856
+  books:
+    - title: Das Buch der Lieder
+      published: 1827
+- name: Sigmund Freud
+  born: 1856
+  died: 1939
+  books:
+    - title: The Interpretation of Dreams
+      published: 1899
+    # The standard edition of the complete psychological works of Sigmund Freud?
+
+## Spanish
+- name: Miguel de Cervantes
+  born: 1547
+  died: 1616
+  books:
+    - title: Don Quixote
+      published: 1615
+
+## Portuguese
+- name: Luís de Camões
+  born: 1524
+  died: 1580
+  books:
+    - title: The Lusiads
+      published: 1572
+
+## Italian
+- name: Dante Alighieri
+  born: 1265
+  died: 1321
+  books:
+    - title: The Divine Comedy
+      published: 1320
+- name: Giovanni Boccaccio
+  born: 1313
+  died: 1375
+  books:
+    - title: The Decameron
+      published: 1358
+- name: Petrarch
+  born: 1304
+  died: 1374
+  books:
+    - title: Canzoniere
+      published: 1353
+- name: Torquato Tasso
+  born: 1544
+  died: 1595
+  books:
+    - title: Jerusalem Delivered
+      published: 1581
+
+## Danish
+- name: Hans Christian Andersen
+  born: 1805
+  died: 1875
+  books:
+    - title: Fairy Tales of Hans Christian Andersen # This is a later collection on Project Gutenberg
+      published: 1870
+- name: Søren Kierkegaard
+  born: 1813
+  died: 1855
+  books:
+    - title: Either-Or
+      published: 1843
+    - title: The Sickness unto Death
+      published: 1849
+
+## Norwegian
+- name: Henrik Ibsen
+  born: 1828
+  died: 1906
+  books:
+    - title: A Doll's House
+      published: 1879
+    - title: Hedda Gabler
+      published: 1890
+    - title: The Master Builder
+      published: 1892
+
+## Russian
+- name: Aleksandr Pushkin
+  born: 1799
+  died: 1837
+  books:
+    - title: Eugene Onegin
+      published: 1833
+- name: Mikhail Lermontov
+  born: 1814
+  died: 1841
+  books:
+    - title: A Hero of Our Time
+      published: 1840
+- name: Nikolai Gogol
+  born: 1809
+  died: 1852
+  books:
+    - title: The Government Inspector
+      published: 1836
+    - title: Dead Souls
+      published: 1842
+- name: Fyodor Dostoevsky
+  born: 1821
+  died: 1881
+  books:
+    - title: Crime and Punishment
+      published: 1866
+    - title: The Idiot
+      published: 1868
+    - title: The Brothers Karamazov
+      published: 1880
+- name: Ivan Turgenev
+  born: 1818
+  died: 1883
+  books:
+    - title: Fathers and Sons
+      published: 1862
+- name: Leo Tolstoy
+  born: 1828
+  died: 1910
+  books:
+    - title: War and Peace
+      published: 1869
+    - title: Anna Karenina
+      published: 1877
+- name: Anton Chekhov
+  born: 1860
+  died: 1904
+  books:
+    - title: The Seagull
+      published: 1895
+    - title: Uncle Vanya
+      published: 1900
+    - title: The Cherry Orchard
+      published: 1904
+    # Short stories
